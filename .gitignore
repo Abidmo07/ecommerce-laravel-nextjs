@@ -1,0 +1,15 @@
+# Node (frontend)
+frontend/node_modules
+
+# Laravel (backend)
+backend/vendor
+backend/.env
+
+# OS/Editor
+.DS_Store
+*.log
+.env
+
+# IDEs
+.vscode
+.idea
